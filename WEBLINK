@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="TRINIDAD" tvg-logo="https://www.sloganlist.com/upfile/202010/2020102281882785.png",TTT
+#EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209469_ttt.jpeg",TTT
 http://iptvcdn.airlinktt.co/ttorigin01/live/smil:TTT.smil/playlist.m3u8
 #EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209470_cnc3.jpeg" ,CNC3
 http://iptvcdn.airlinktt.co/ttorigin03/live/smil:n_CNC3.smil/playlist.m3u8
@@ -37,14 +37,14 @@ http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/53530
 #EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209567_tv6.png",TV6 Backup
 http://hostengine.live/live/RayMcDatt56/Uld2rukiJBuCd5GC/218020.m3u
 https://tvnow.best/api/stream/yale/yale/livetv.epg/ccn.tv6.tt.car.m3u8
-#EXTINF:-1 group-title="TRINIDAD" tvg-logo="https://www.sloganlist.com/upfile/202010/2020102281882785.png",TTT Backup
+#EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209469_ttt.jpeg",TTT Backup
 https://is.gd/jgv8n9
-#EXTINF:-1 group-title="TRINIDAD" tvg-logo="https://www.sloganlist.com/upfile/202010/2020102281882785.png",TTT Backup
+#EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209469_ttt.jpeg",TTT Backup
 https://131.72.76.184/live/smil:TTT.smil/chunklist_b4000000.m3u8
 http://globalstreamz.xyz:5050/stone149@gmail.com/AuMesPyCFC/701261
-#EXTINF:-1 group-title="TRINIDAD" tvg-logo="https://www.sloganlist.com/upfile/202010/2020102281882785.png",TTT Backup
+#EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209469_ttt.jpeg",TTT Backup
 http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/149591
-#EXTINF:-1 group-title="TRINIDAD" tvg-logo="https://www.sloganlist.com/upfile/202010/2020102281882785.png",TTT Backup
+#EXTINF:-1 group-title="TRINIDAD" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209469_ttt.jpeg",TTT Backup
 https://tvnow.best/api/stream/yale/yale/livetv.epg/ttt.car.m3u8
 
 #EXTINF:-1 group-title="TRINIDAD RADIO" tvg-logo="https://cdn.instant.audio/images/logos/trinidadradiostations-net/music.png",97.1FM
