@@ -309,7 +309,7 @@ http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1278498
 
 #EXTINF:-1 group-title="CARIBBEAN" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209568_synergy-tv.png",SYNERGY TV
 http://iptvcdn.airlinktt.co/ttorigin01/live/smil:SYNERGY.smil/playlist.m3u8
-#EXTINF:-1 group-title="CARIBBEAN" tvg-logo="tvg-logo="https://alpha.uscreencdn.com/images/offer/146983/newrokuchannelicon1280768.1705124858.png",VIBES
+#EXTINF:-1 group-title="CARIBBEAN" tvg-logo="https://e175926d5126308ea882.cdn6.editmysite.com/uploads/b/646cd1c0-7f82-11ea-a33e-9d9e3e29c105/vibez.png",VIBES
 https://131.72.76.184/live/smil:VIBES.smil/chunklist_b4000000_slen.m3u8
 #EXTINF:-1 group-title="CARIBBEAN" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209566_wesn.png",WESN
 http://iptvcdn.airlinktt.co/ttorigin03/live/smil:WESN.smil/playlist.m3u8
@@ -930,14 +930,16 @@ https://cdnesmain.telesur.ultrabase.net/mbliveMain/360p/chunklist.m3u8
 https://1a-1791.com/live/r31jzt5k/slot-32/qyp9-ih3g_360p/chunklist_DVR.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/vKfOavW.png",Canal I (1080p)
 https://streaming.canal-i.com/canal-i/live/master.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/P50VjRX.png",Telesur (720p)
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/telesur.stream/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/P50VjRX.png",Telesur (1080p)
+http://181.78.211.244:8005/play/a0cc/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/P50VjRX.png",Telesur English (480p)
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/P50VjRX.png",Telesur English HD (1080p)
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/P50VjRX.png",Telesur HD (1080p)
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/nGJlulj.png",UN24 (720p)
+https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/FeRTDqz.png",Venezolana de Televisión (480p)
 https://live-c.cf.dmcdn.net/sec2(bDR0xuHPNJCfLs_4ZRVb4CVYQSdixvkRzOsLu7dNy1d_VCdBgenCW9BzrmCFg4DpZdoPVo9_2AWfsR-xgfpl7xkAchS82CsvCXTUIu6d4zIFiYeq8v409k3_Gg2ut9Ir)/dm/3/x930kre/d/live-380.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/yaEyv29.png",TV FANB (480p)
@@ -971,59 +973,67 @@ https://streamtv.intervenhosting.net:3161/live/telecentrolive.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/KLGeznX.png",UNI TV (720p)
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/ew44KOZ.png",Canal C del Zulia (1080p)
-https://calm-forest-3478.cristianbracho904.workers.dev/master.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://imgur.com/hzM9D9L.jpg",GlobalTV (480p) [Not 24/7]
 https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/v6nRdxQ.png",Globovision (576p)
-http://181.78.8.199:8000/play/a09k/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/v6nRdxQ.png",Globovision (720p)
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/jxCirrP.png",Grande TV
 https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/l11Ixhi.jpeg",Isla TV (480p)
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/HyXYR2o.png",IVC (480p)
+http://200.59.191.177:8000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1",Latina TV (1080p)
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/yfgTa2d.png",Monagas Visión (720p) [Not 24/7]
-https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/TEr1U90.png",Oasis Televisión (720p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/TEr1U90.png",Oasis Television (720p) [Not 24/7]
 http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/usrP6T2.png",Onza TV (720p)
-https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/jHUSfGz.png",PortuTV (480p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/usrP6T2.png",Onza TV (1080p)
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/jHUSfGz.png",Portuguesa Television (480p) [Not 24/7]
 https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/zRX91Xr.png",Siembra TV [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/zRX91Xr.png",Siembra TV (Venezuela) (720p) [Not 24/7]
 https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/jOroeJZ.png",Somos TV (720p) [Not 24/7]
 https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png",TAM TV
 https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/YDE4Jsi.jpg",Teleboconó (720p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/YDE4Jsi.jpg",Telebocono (720p) [Not 24/7]
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro (480p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/QtRNfaj.png",Telecentro (Venezuela) (480p) [Not 24/7]
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/cxvkUvK.png",Televen (576p)
-http://181.78.8.199:8000/play/a09j/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/omZQfq0.jpeg",Teleguarico (1280p)
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png",Televen (1080p)
+http://38.134.250.110:8000/play/a02i/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png",Torococo TV (720p) [Not 24/7]
 https://us.streaminghd.cl/torococotelevision/video.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG",TRT (410p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG",TRT (Venezuela) (410p) [Not 24/7]
 https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/OBEmXQF.png",Tu TV (720p)
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/c1YHQ8K/tvandes.png",TV Andes (720p) [Not 24/7]
 https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg",TV Oasis Monay (720p)
-https://servilive.com:3562/live/vav4c8z38live.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/yaEyv29.png",TV FANB (576p)
+http://200.59.191.177:8000/play/a0le/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/hwd7osJ.jpeg",TV Oasis Monay (1080i)
+https://live.teve.pro/live/tvoasis/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/QX5DVUB.png",TVes (1080p)
+http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://intervenhosting.net/imagenes/tvmparati.jpg",TVM para ti (1080p)
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/J8ztiAN.png",TVS (720p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/J8ztiAN.png",TVS (Venezuela) (720p)
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/NMI2Wed.png",Vale TV (480p) [Not 24/7]
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/gm1m8hW.png",Venevision (720p)
-http://177.234.249.178:8888/VENEVISION/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/vtGED07.jpg",Venevisión Internacional (720p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/gm1m8hW.png",Venevision (576p)
+http://181.78.8.199:8000/play/a0if/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/vtGED07.jpg",Venevision Internacional (720p)
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg",Wata Vision
-https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/FeRTDqz.png",Venezolana de Television (480p)
+http://200.59.191.177:8000/play/a0l5/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg",Wata Vision (1080p)
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/wFC6Xxq.png",Televisora de Oriente (480p)
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://www.retroplustv.com/gallery/LOGO%20RETRO%20PLUS%20582X198-ts1680109231.jpg?ts=1730928546",Retro Plus TV (720p)
@@ -1036,8 +1046,10 @@ http://204.157.96.12:25461/play/qouZrBRqisw6-KaJYNM6fIIobVGd6tURpgKPISfEUb6b37iw
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/JCpbUZB.png",Italianissimo (360p) [Not 24/7]
 https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/EJf1eRt.png",LaPuraCrema Television
-https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/EJf1eRt.png",LaPuraCrema Television (1080p)
+https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",Optiradio FM SD (480i) [Not 24/7]
+https://cdn.kift.live/live/optiradiotv/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/n3PweBQ.png",Oxigeno TV (360p) [Not 24/7]
 https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",Aguacate TV (480p)
@@ -1046,38 +1058,46 @@ https://streamtv.intervenhosting.net:3040/hybrid/play.m3u8
 https://vcp.myplaytv.com/mdatv/mdatv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/qj1qBn1.png",Panavision (1080p)
 https://vcp.myplaytv.com/panavision/panavision/chunklist_w1563195636.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg",Aguacate TV (1080p)
+https://stream.aguacatetv.com:3949/hybrid/play.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",FX Latin America (1080p)
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg",Guaro TV (720p)
 https://stream.guarotv.net:3592/hybrid/play.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",interTV (1080p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/i0Qexxd.png",Hola! TV Latin America (720p)
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",Inter TV (Venezuela) (1080p)
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/vvqk2hw/LOGO-HORIZONTAL-text.png",La Tele Tuya (576p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Tele_Tuya_Logo_%282026%29.png",La Tele Tuya (576p)
 http://181.78.8.199:8000/play/a0fs/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg",Lara en Redes
 https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/unE2LGz.jpg",Más Talk (1080p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",Lifetime Latin America (1080p)
+http://138.121.15.230:9002/LIFETIME/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/unE2LGz.jpg",Mas Talk (1080p)
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg",Maxima TV
 https://maximatv.net/hls/stream.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",MTV Latin America (1080p)
 http://15.204.246.24:8080/MTVHD/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",Norteña TV (576p)
-https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",Nortena Tv (1080p)
+https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT Latin America (1080p)
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/uc3zqcP.png",Ve Plus (720p)
+http://186.148.196.100:8000/play/a01d
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg",LGD TV (480p)
 https://streamtv.intervenhosting.net:3259/hybrid/play.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/YwUVTmS.png",Enlace (Costa Rica) (480p)
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/chunklist_b1136000_sleng.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/iZMDddR.png",Reforma TV (1080p)
 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/veeuqS1.png",Alcance TV (720p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/veeuqS1.png",Alcance TV (Venezuela) (720p)
 https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/QtCgtZq.jpg",Audaz TV (432p) [Not 24/7]
 https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg",LGD Television (720p)
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/8dt7awY.jpeg",Proclamación TV [Not 24/7]
-https://video2.getstreamhosting.com:19360/8000/8000.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png",Canal Diplomático (720p) [Not 24/7]
 https://vcp.myplaytv.com/canaldiplomatico/canaldiplomatico/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png",Canal Diplomatico
@@ -1094,8 +1114,20 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_578.m3u8
 https://epg.provider.plex.tv/library/parts/608049affa2b8ae93c2c42d2-666337fb76ca410aa18e7053/variant.m3u8?url=b3278702b1f96abb63f56a9168cecef3-9aa45ee008694539b8a95fe18e133fe1b084cdbe88cd0619f5e09ee743bbe7635553039f20a9ca54d0454ba1a40a727ec41e5d706bddafd1ffbefc71e52141943c94b1370b79881f3700ea0c5d8d25f61ffee03ad9e27b0624f06b630fd49ad31e71ad12e7e8ad66455ad71dbd1330f9bacc4870a79e689ec016320911cdfc2d271f6c746e101ba7f0138cf363337d888c31124c7e0b3f9933bd98041d40777e&x-plex-token=UjSnXMZj1NVjxCr7HCYT&x-plex-advertising-identifier=&x-plex-advertising-donottrack=0&x-plex-drm=&x-plex-device-screen-resolution=&x-plex-device-vendor=&x-plex-version=&x-plex-session-id=&x-plex-playback-session-id=&x-plex-playback-id=&x-plex-provider-streaming-start=1728331601
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",AS3 Sport TV (1080p)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",ESPN 4 Latin America (1080p)
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",ESPN 5 Latin America (720p)
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/I6gsUqD.png",Meridiano TV (576p)
 http://181.78.8.199:8000/play/a0fr/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/IjN1Nhm.png",SportsMax News (1080p)
+http://181.79.86.130:8000/play/a081/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/TeleSUR.jpg",TeleSUR HD (720p)
 https://cdnesmain.telesur.ultrabase.net/mbliveMain/hd/chunklist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://w1.pngwing.com/pngs/439/482/png-transparent-india-design-television-brics-television-channel-television-show-film-cable-television-russia.png",TV BRICS HD (1080p)
@@ -1106,7 +1138,7 @@ https://rt-esp.rttv.com/dvr/rtesp/playlist_2500Kb.m3u8
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/0bqJksL.png",Vepaco TV (720p)
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://graph.facebook.com/cgtnenespanol/picture?width=200&height=200",CGTN en Español (1080p)
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://graph.facebook.com/cgtnenespanol/picture?width=200&height=200;News",CGTN en Español (1080p)
 https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/5vaEhfy.png",Tlaxcala Televisión (480p) [Not 24/7]
 https://vid.mega00.com:5443/LiveApp/streams/928111829917388844551988/928111829917388844551988.m3u8?token=null
@@ -1152,32 +1184,66 @@ https://eu1.servers10.com:8081/8192/index.m3u8
 https://rt-esp.rttv.com/dvr/rtesp/playlist_64Kb.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/BB93NQP.png",Al Jazeera English (720p)
 https://live-hls-web-aje-fa.getaj.net/AJE/05.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal (1080p)
-http://15.204.246.24:8080/CinecanalHD/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central Latin America (1080p)
-http://15.204.246.24:8080/ComedyCentralHD/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/xXGeZms.png",123TV (480p)
+http://200.59.191.177:8000/play/a0lb/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon Latin America (1080p)
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet Latin America HD (1080p)
+http://200.50.155.180:8010/play/animal/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",Investigation Discovery Latin America (1080p)
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic Latin America (1080p)
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/Qm88HT0.png",ANTV (Venezuela) (720p)
+http://181.78.8.199:8000/play/a0fo/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network Latin America North Atlantic (1080p)
+http://45.173.12.70:8000/play/a0fj
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel Latin America (1080p)
-http://15.204.246.24:8080/DisneyHD/index.m3u8
+http://38.250.174.39:8199/play/a03h/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel Latin America Center (1080p)
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel Latin America Panregional HD (1080p)
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr. Latin America (1080p)
 http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr. Latin America North HD (1080p)
 http://181.78.14.26:4000/play/a073/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/Znd1Ml9.png",Explosión Creativa (720p) [Not 24/7]
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/3yXRbQy.png",Tooncast (1080p)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal (1080p)
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png",Colombeia (576p)
+http://200.59.191.177:8000/play/a0la/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/VEYhkDq.png",Vive (576p)
+http://200.59.191.177:8000/play/a0l6/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central Latin America (1080p)
+http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://intervenhosting.net/roku/conexiontv/conexiontv1.png",Conexion TV (1080p)
+https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",Studio Universal Latin America (1080p)
+http://38.250.174.39:8199/play/a010/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",Universal TV Latin America (1080p)
+http://38.250.174.39:8199/play/a01f/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",USA Network Latin America (1080p)
+http://138.121.15.230:9002/USA/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png;News",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/Znd1Ml9.png",EXC TV (720p) [Not 24/7]
 https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon Latin America (1080p)
-http://15.204.246.24:8080/NickHD/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/AJIN8Dc.png",ShowVen TV (720p)
-https://cdnbarinas.tvzamora.com/showven/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network Latin America (1080p)
+http://168.196.127.137:6001/play/a09v/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",HGTV Latin America (1080p)
+http://38.87.224.19:2220/play/a01p/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC Latin America (1080p)
+http://38.134.250.110:8000/play/a00n/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg;Music",Mas Network Television (720p)
+https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/AJIN8Dc.png",ShowVen TV (480p)
+http://200.59.191.177:8000/play/a0lf/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",Star Channel Latin America (1080p)
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",Studio Universal Latin America (1080p)
-http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
-#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",Universal TV Latin America (1080p)
-http://15.204.246.24:8080/UniversalHD/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/B26qL3e.png",Sun Channel (720p)
+http://168.196.127.137:6001/play/a06p/index.m3u8
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",TNT Series Latin America (1080p)
+http://168.196.127.137:6001/play/a095/index.m3u8
 #EXTINF:-1 group-title="VENEZUELA" tvg-logo="https://i.imgur.com/A3bU5e7.png",TV Familia (720p)
 https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8
 
@@ -1461,305 +1527,377 @@ http://portal5458.com:8080/live/33567/33567/48365.m3u8
 #EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://tlgrm.re/images/starz-encore-us.png",Starz Encore East
 http://portal5458.com:8080/live/33567/33567/49164.m3u8
 
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s51529_dark_360w_270h.png",A&E TV
-http://23.239.31.26:8989/aande/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s111871_dark_360w_270h.png",ACC Network
-http://23.237.104.106:8080/USA_ACCN/mpegts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16496_dark_360w_270h.png",Adult Swim
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s10003_ll_h15_ab.png?w=512&h=270",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/australia/abc-news-au.png",ABC News Australia
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/abc-news-live-us.png",ABC News Live
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/cadba7ae-a1d3-4bce-b8c6-1fc919bee09b/5.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=512&h=270",ACC Digital Network
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/37d38805-03d5-45f5-b40d-4ec9524040e5/4.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=512&h=270",ACC Network
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/20fe5d0f7c7c199fb745549b3b7a4245.png",AccuWeather NOW
+https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=512&h=270",ACE TV
+https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/adult-swim-us.png",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s44263_dark_360w_270h.png",Altitude Sports
-http://s.rocketdns.info:8080/live/39619456/57108545/332892.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10021_dark_360w_270h.png",AMC
-http://23.239.31.26:8989/amc/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png",Animal Planet
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s59337_ll_h15_ab.png?w=512&h=270",AMC
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=512&h=270",American Heroes Channel
+http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/animal-planet-us.png",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/0dec42cc5ef48c489cc10db906dc5b9b.png",Aspire
-http://s.rocketdns.info:8080/live/39619456/57108545/21630.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28506_dark_360w_270h.png",AXS TV
-http://23.239.31.26:8989/axstv/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s64492_dark_360w_270h.png",BBC America
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/axs-tv-us.png",AXS TV
+https://tvsen6.aynaott.com/axs/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bbc-america-us.png",BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x364.png",BBC One
-http://193.239.186.231/BBC1/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png",BBC World News
-https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x1590.png",beIN Sports 1
-https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10051_dark_360w_270h.png",BET
-http://s.rocketdns.info:8080/live/39619456/57108545/647385.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s56783_dark_360w_270h.png",Big Ten Network
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s101449_ll_h15_ac.png?w=512&h=270",BBC News
+https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/11e5fc40-66ff-4670-a4c5-bacf24feb307/5.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=512&h=270",beIN Sports USA
+https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bein-sports-xtra-us.png",beIN Sports XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/big-ten-network-us.png",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s71799_dark_360w_270h.png",Bloomberg TV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bloomberg-television-us.png",Bloomberg
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s21883_dark_360w_270h.png",Boomerang
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=512&h=270",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s73067_dark_360w_270h.png",Bounce TV
-http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10057_dark_360w_270h.png",Bravo TV
-http://s.rocketdns.info:8080/live/39619456/57108545/2655.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s93430_dark_360w_270h.png",Buzzr
-https://buzzrota-web.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10161_dark_360w_270h.png",C-SPAN
-http://s.rocketdns.info:8080/live/39619456/57108545/92792.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12131_dark_360w_270h.png",Cartoon Network
-http://23.237.104.106:8080/USA_CARTOON_NETWORK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10098_dark_360w_270h.png",CBS
-http://stream.cammonitorplus.net/1810/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s104846_dark_360w_270h.png",CBS News 24/7
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/47934.png",Bounce XL
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/8e6ed441-f0dd-47af-804b-fc6a9c186932/4.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s17610_ll_h15_ag.png?w=512&h=270",Bravo TV
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/buzzr-us.png",Buzzr
+https://buzzrota-ono.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cartoon-network-us.png",Cartoon Network
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/cbc-news-network-ca.png",CBC News Network
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/26da6e5f-0320-440e-b8b0-c5bf0ac95941/4.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-logo-white-us.png",CBS
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-news-24-7-us.png",CBS News 24/7
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s133691_dark_360w_270h.png",CBS Sports Golazo Network
-https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png",CBS Sports Network
-http://s.rocketdns.info:8080/live/39619456/57108545/3621.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s34933_dark_360w_270h.png",Cinemax
-http://23.237.104.106:8080/USA_CINEMAX/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10138_dark_360w_270h.png",CMT
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-sports-golazo-network-us.png",CBS Sports Golazo Network
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-sports-network-us.png",CBS Sports Network
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch545_160_115",CCTV-13
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/charge-us.png",Charge!
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cheddar-us.png",Cheddar
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-classics-us.png",Cinemax Classics
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-hits-us.png",Cinemax Hits
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-us.png",Cinemax West
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cmt-us.png",CMT
 http://23.237.104.106:8080/USA_CMT/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10139_dark_360w_270h.png",CNBC
-http://s.rocketdns.info:8080/live/39619456/57108545/3624.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58646_dark_360w_270h.png",CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10149_dark_360w_270h.png",Comedy Central
-http://23.237.104.106:8080/USA_COMEDY_CENTRAL/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82470_dark_360w_270h.png",Comedy TV
-http://s.rocketdns.info:8080/live/39619456/57108545/77411.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s97051_dark_360w_270h.png",Comet TV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnbc-world-us.png",CNBC World
+https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnn-us.png",CNN
+#EXTVLCOPT:http-referrer=https://usnewson.com/
+https://p9.usnlive.com/stream/cnn.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/6001770.png",CNN Headlines
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/90541a38-680a-49bd-b338-b360726f0422/3.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=512&h=270",CNN International
+https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/comedy-central-us.png",Comedy Central
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/comet-us.png",Comet
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30156_dark_360w_270h.png",Cooking Channel
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cooking-channel-us.png",Cooking Channel
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s117160_dark_360w_270h.png",Court TV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/court-tv-us.png",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s78851_dark_360w_270h.png",Cozi TV
-http://s.rocketdns.info:8080/live/39619456/57108545/2604.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61469_dark_360w_270h.png",Crime & Investigation Network
-http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/mpegts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/afd5b481b327d204087dfde6a7741f9d.png",CW
-http://s.rocketdns.info:8080/live/39619456/57108545/3115.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11150_dark_360w_270h.png",Discovery Channel
-http://23.237.104.106:8080/USA_DISCOVERY/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16618_dark_360w_270h.png",Discovery Family Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/2598.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16125_dark_360w_270h.png",Discovery Life
-http://s.rocketdns.info:8080/live/39619456/57108545/2597.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24282_dark_360w_270h.png",Discovery Science
-http://s.rocketdns.info:8080/live/39619456/57108545/2595.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10171_dark_360w_270h.png",Disney Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/2591.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18279_dark_360w_270h.png",Disney XD
-http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s109752_light_360w_270h.png",DSports
-http://148.222.230.197:8000/play/a0mm/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107396_light_360w_270h.png",DSports 2
-http://181.64.27.65:8000/play/a0dq/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107455_white_360w_270h.png",DSports Plus
-http://190.108.83.69:8000/play/a05w/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/f73b80e3eb56cec06df6705d00e2f422.png",E! Entertainment
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cozi-tv-us.png",COZI TV
+http://173.225.32.123/Cozi-2358/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/create-us.png",Create
+https://create.lls.pbs.org/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/crime-and-investigation-us.png",Crime & Investigation Network
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/c681d02dfd801ac36c904ba4e8dceed7.png",Cubavisión Internacional
+http://90.183.52.46:4000/play/a04a/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cw-us.png",CW
+http://23.237.104.106:8080/USA_WGN/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/destination-america-us.png",Destination America
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-channel-us.png",Discovery Channel
+http://212.5.144.156:8080/discovery/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-family-us.png",Discovery Family Channel
+https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-channel-us.png",Disney Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-jr-us.png",Disney Junior
+https://tvsen5.aynaott.com/disney/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-xd-us.png",Disney XD
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/dmax-uk.png",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/dw-int.png",DW News
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/e-entertainment-us.png",E! Entertainment
 http://23.237.104.106:8080/USA_E/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png",ESPN
-http://41.205.93.154/ESPN/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16485_dark_360w_270h.png",ESPN News
-http://s.rocketdns.info:8080/live/39619456/57108545/3640.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45654_dark_360w_270h.png",ESPN U
-http://23.237.104.106:8080/USA_ESPNU/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12444_dark_360w_270h.png",ESPN2
-http://s.rocketdns.info:8080/live/39619456/57108545/21590.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s44718_dark_360w_270h.png",Food Network
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-us.png",ESPN
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-deportes-us.png",ESPN Deportes
+http://154.12.107.98:8000/play/a08s
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png",ESPN2
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espnews-us.png",ESPNEWS
+http://41.205.93.154/ESPNNEWS/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-u-us.png",ESPNU
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/euro-news-ca.png",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=512&h=270",FloRacing 24/7
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/food-network-us.png",Food Network
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_dark_360w_270h.png",Fox
-http://stream.cammonitorplus.net/1752/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58649_dark_360w_270h.png",Fox Business
-http://41.205.93.154/FOXBUSINESS/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16374_dark_360w_270h.png",Fox News
-http://s.rocketdns.info:8080/live/39619456/57108545/2543.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82541_dark_360w_270h.png",Fox Sports 1
-http://s.rocketdns.info:8080/live/39619456/57108545/2501.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s33178_dark_360w_270h.png",Fox Sports 2
-http://s.rocketdns.info:8080/live/39619456/57108545/2500.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10093_dark_360w_270h.png",Freeform TV
-http://s.rocketdns.info:8080/live/39619456/57108545/2502.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14929_dark_360w_270h.png",FUSE
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-us.png",Fox
+https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-business-us.png",Fox Business
+https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png",Fox News
+#EXTVLCOPT:http-referrer=https://usnewson.com/
+https://p9.usnlive.com/stream/foxnews.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-sports-1-us.png",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-24-fr.png",France 24
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fuse-us.png",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14321_dark_360w_270h.png",FX
-http://23.237.104.106:8080/USA_FX/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70253_dark_360w_270h.png",FX Movie Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/3736.ts
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fx-us.png",FX
+http://23.237.104.27:8080/USA_FX/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fxm-movie-channel-us.png",FX Movie Channel
+https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts
 #EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fxx-us.png",FXX
-http://23.237.104.106:8080/USA_FXX/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16834_dark_360w_270h.png",FYI TV
-http://s.rocketdns.info:8080/live/39619456/57108545/30924.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14909_dark_360w_270h.png",Game Show Network
-http://s.rocketdns.info:8080/live/39619456/57108545/648975.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82563_dark_360w_270h.png",getTV
-http://s.rocketdns.info:8080/live/39619456/57108545/30928.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14899_dark_360w_270h.png",Golf Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/2385.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89922_dark_360w_270h.png",Grit TV
-http://s.rocketdns.info:8080/live/39619456/57108545/40583.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11221_dark_360w_270h.png",Hallmark Channel
-http://23.237.104.106:8080/USA_HALLMARK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s105723_dark_360w_270h.png",Hallmark Family
-http://s.rocketdns.info:8080/live/39619456/57108545/660922.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61522_dark_360w_270h.png",Hallmark Mystery
-http://s.rocketdns.info:8080/live/39619456/57108545/2492.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10240_dark_360w_270h.png",HBO
-http://23.237.104.106:8080/USA_HBO/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68140_dark_360w_270h.png",HBO 2
-http://23.237.104.106:8080/USA_HBO2/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s59839_dark_360w_270h.png",HBO Comedy
-http://23.237.104.106:8080/USA_HBO_COMEDY/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18431_dark_360w_270h.png",HBO Zone
-http://23.237.104.106:8080/USA_HBO_ZONE/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s87679_dark_360w_270h.png",History Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/645913.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10145_dark_360w_270h.png",HLN TV
+http://23.237.104.27:8080/USA_FXX/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/galavision-us.png",Galavisión
+https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/game-show-central-vod-us.png",Game Show Central
+https://wurlgameshownetwork.global.transmit.live/hls/68d174d50531b397b61a7797/v1/gsn_gameshowchannnel_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/game-show-network-us.png",Game Show Network
+https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=512&h=270",Golf Channel
+https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002QQ7SV.png?w=512&h=270",Great Entertainment Television
+https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hallmark-channel-us.png",Hallmark Channel
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.vizio.com/api/imageid/1648021508/600/130?quality=80",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/bf3f1b07-6a0a-4e5b-8eb9-9ba0de5b9e45/5.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/heartland-us.png",Heartland
+https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hgtv-us.png",HGTV
+https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/history-channel-us.png",History Channel
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/00l9cyk0hoy9rx0kp05s0/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hln-us.png",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11066_dark_360w_270h.png",INSP
-http://s.rocketdns.info:8080/live/39619456/57108545/74682.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16615_dark_360w_270h.png",Investigation Discovery
-http://s.rocketdns.info:8080/live/39619456/57108545/88083.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18633_dark_360w_270h.png",ION TV
-http://s.rocketdns.info:8080/live/39619456/57108545/555699.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24292_dark_360w_270h.png",ITV1
-http://s.rocketdns.info:8080/live/39619456/57108545/527497.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10918_dark_360w_270h.png",Lifetime
-http://41.205.93.154/LIFETIME/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18480_dark_360w_270h.png",Lifetime Movie Network
-http://23.237.104.106:8080/USA_LMN/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s113768_dark_360w_270h.png",Marquee Sports Network
-http://s.rocketdns.info:8080/live/39619456/57108545/55178.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s62081_dark_360w_270h.png",MLB Network
-http://s.rocketdns.info:8080/live/39619456/57108545/3661.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s31046_dark_360w_270h.png",MotorTrend TV
-http://s.rocketdns.info:8080/live/39619456/57108545/3747.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10979_dark_360w_270h.png",MSG
-http://23.237.104.106:8080/USA_MSG/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16300_dark_360w_270h.png",MSNBC
-http://s.rocketdns.info:8080/live/39619456/57108545/3748.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10986_dark_360w_270h.png",MTV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ifc-us.png",IFC
+http://23.237.104.106:8080/USA_IFC/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/insp-us.png",INSP
+https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/investigation-discovery-us.png",Investigation Discovery
+http://212.5.144.156:8080/id/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ion-television-us.png",ION TV
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2cafedb5-9ec8-4103-a8d1-3c3a4aaf4ea3/1.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/laff-us.png",Laff TV
+https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=512&h=270",Law & Crime
+https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/lifetime-movies-us.png",Lifetime Movie Network
+http://23.237.104.27:8080/USA_LMN/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/live-now-fox-us.png",LiveNOW from FOX
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/me-tv-us.png",MeTV
+https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/me-tv-toons-us.png",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mgm-plus-us.png",MGM+
+https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/movies-us.png",Movies!
+https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ms-now-us.png",MS NOW
+#EXTVLCOPT:http-referrer=https://usnewson.com/
+https://p9.usnlive.com/stream/msnbc.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mtv-us.png",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49438_dark_360w_270h.png",National Geographic
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mtv-live-us.png",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/national-geographic-us.png",Nat Geo
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32281_dark_360w_270h.png",NBA TV
-http://23.237.104.106:8080/USA_NBA/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10991_dark_360w_270h.png",NBC
-http://stream.cammonitorplus.net/1812/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63138_dark_360w_270h.png",NBC Sports Bay Area
-http://s.rocketdns.info:8080/live/39619456/57108545/2436.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png",NBC Sports Boston
-http://s.rocketdns.info:8080/live/39619456/57108545/2435.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_dark_360w_270h.png",NBC Sports California
-http://stream.cammonitorplus.net/1795/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s114140_dark_360w_270h.png",NBC Sports NOW
-https://jmp2.uk/stvp-USBD420002446
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png",NBC Sports Philadelphia
-http://s.rocketdns.info:8080/live/39619456/57108545/3769.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s35038_dark_360w_270h.png",NESN
-http://s.rocketdns.info:8080/live/39619456/57108545/149310.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s91096_dark_360w_270h.png",NewsNation
-http://s.rocketdns.info:8080/live/39619456/57108545/647784.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nfl-network-hz-us.png",NFL Network
-http://23.237.104.106:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58570_dark_360w_270h.png",NHL Network
-http://s.rocketdns.info:8080/live/39619456/57108545/3672.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s19211_dark_360w_270h.png",Nick Jr
-http://s.rocketdns.info:8080/live/39619456/57108545/74691.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11006_dark_360w_270h.png",Nickelodeon
-http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30420_dark_360w_270h.png",Nicktoons
-http://s.rocketdns.info:8080/live/39619456/57108545/3674.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14776_dark_360w_270h.png",Outdoor Channel
-http://23.237.104.106:8080/USA_OUTDOOR/mpegts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15807_dark_360w_270h.png",Ovation
-http://s.rocketdns.info:8080/live/39619456/57108545/31180.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/68db5ec4dba40181592406e7c3128fc7.png",Oxygen
-http://s.rocketdns.info:8080/live/39619456/57108545/3756.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11163_dark_360w_270h.png",Paramount Network
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nat-geo-wild-alt-us.png",Nat Geo Wild
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nba-tv-icon-us.png",NBA TV
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png",NBC
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/b413205d8c868193274e/s114174_dark_360w_270h.png",NBC News NOW
+https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/3407281be3ae95939749/s114140_dark_360w_270h.png",NBC Sports NOW
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbcsn-philadelphia-us.png",NBC Sports Philadelphia
+http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x1900.png",News24
+https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x1899.png",News24 Weather
+https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x1901.png",News24 World
+https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/newsmax-tv-us.png",Newsmax TV
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/newsmax2-us.png",Newsmax2
+https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/news-nation-us.png",NewsNation
+http://doubleclicktv.live:80/natashahawkins/1784295306/995
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nfl-network-us.png",NFL Network
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/nhk-world-japan-int.png",NHK World Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-jr-us.png",Nick Jr
+http://212.5.144.156:8080/nickjr/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nickelodeon-us.png",Nickelodeon
+http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-toons-us.png",Nicktoons
+http://41.205.93.154/NICKTOONS/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/one-america-news-network-us.png",One America News
+https://a-cdn.klowdtv.com/live1/oan_720p/chunks.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/oprah-winfrey-network-us.png",Oprah Winfrey Network
+http://23.237.104.106:8080/USA_OWN/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/outdoor-channel-us.png",Outdoor Channel
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/paramount-network-us.png",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s101364_dark_360w_270h.png",PBS Kids
-https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16715_dark_360w_270h.png",Pop TV
-http://s.rocketdns.info:8080/live/39619456/57108545/3863.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s79027_dark_360w_270h.png",Premier Sports 1
-http://s.rocketdns.info:8080/live/39619456/57108545/89089.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s109162_dark_360w_270h.png",Premier Sports 2
-http://s.rocketdns.info:8080/live/39619456/57108545/89090.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68385_dark_360w_270h.png",Reelz Channel
-http://23.237.104.106:8080/USA_REELZ/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89535_dark_360w_270h.png",SEC Network
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/pbs-kids-dash-icon-us.png",PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/circle-us.png",Porchlight
+https://circle-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/positiv-us.png",Positiv TV
+https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/real-americas-voice-us.png",Real America's Voice
+https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/reelz-us.png",Reelz Channel
+https://cdn.katapy.io/cache/stream/reelztv/reelztv/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/reuters-vod.png",Reuters 60
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e4161629-c2c1-465c-bce8-b59e4885e7fd/3.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/revolt-us.png",Revolt
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/roar-us.png",ROAR TV
+https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/12316.png",Russia 24
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/south-africa/sabc-news-za.png",SABC News
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-science-icon-us.png",Science Channel
+https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/sec-network-hz-us.png",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/showtime-us.png",Showtime
-http://23.237.104.106:8080/USA_SHOWTIME/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18086_dark_360w_270h.png",Showtime Extreme
-http://s.rocketdns.info:8080/live/39619456/57108545/648984.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s104327_dark_360w_270h.png",Sky Sports Football
-http://s.rocketdns.info:8080/live/39619456/57108545/2188.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG0027JYG2.png_dark_360w_270h.png",Sky Sports News
-http://s.rocketdns.info:8080/live/39619456/57108545/2179.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89362_gray_360w_270h.png",Sky Sports Premier League
-http://s.rocketdns.info:8080/live/39619456/57108545/2182.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58532_dark_360w_270h.png",Smithsonian Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/3812.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s69130_dark_360w_270h.png",Sony Movie Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/2412.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s77744_dark_360w_270h.png",Space City Home Network
-http://s.rocketdns.info:8080/live/39619456/57108545/663927.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://i.gyazo.com/765cce528ddda366695bb178d9dee6da.png",Spectrum SportsNet LA Dodgers
-http://s.rocketdns.info:8080/live/39619456/57108545/74683.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s77422_dark_360w_270h.png",Spectrum SportsNet Lakers
-http://s.rocketdns.info:8080/live/39619456/57108545/512561.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49952_dark_360w_270h.png",Sportsnet 360
-http://s.rocketdns.info:8080/live/39619456/57108545/3073.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s62109_dark_360w_270h.png",Sportsnet East
-http://s.rocketdns.info:8080/live/39619456/57108545/3072.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s50038_dark_360w_270h.png",SportsNet New York
-http://s.rocketdns.info:8080/live/39619456/57108545/3865.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68859_dark_360w_270h.png",Sportsnet One
-http://s.rocketdns.info:8080/live/39619456/57108545/3071.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12719_dark_360w_270h.png",Starz
-http://23.237.104.106:8080/USA_STARZ/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14764_dark_360w_270h.png",Starz Encore Classic
-http://s.rocketdns.info:8080/live/39619456/57108545/3953.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s117217_light_360w_270h.png",STV
-http://s.rocketdns.info:8080/live/39619456/57108545/2168.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11097_dark_360w_270h.png",Syfy
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/showtime-family-zone-us.png",Showtime FamilyZone
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-news-icon-uk.png",Sky News
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/843b9d8c-6622-4872-a404-87fbbf02c829/4.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=512&h=270",Spectrum News+
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/589e9668-62d2-4ace-b695-14ea749d4ec0/2.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/sny-us.png",SportsNet New York
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/0hiq6c61a1o18r1kmwr4v/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-us.png",Starz
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-comedy-us.png",Starz Comedy
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-encore-family-us.png",Starz Encore Family
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/syfy-us.png",Syfy
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11867_dark_360w_270h.png",TBS
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tbs-us.png",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s102862_dark_360w_270h.png",Telemundo
-http://s.rocketdns.info:8080/live/39619456/57108545/2401.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60316_dark_360w_270h.png",Tennis Channel
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58812_dark_360w_270h.png",The Weather Channel
-http://s.rocketdns.info:8080/live/39619456/57108545/42308.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11158_dark_360w_270h.png",TLC
-http://s.rocketdns.info:8080/live/39619456/57108545/2594.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11164_dark_360w_270h.png",TNT
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tbs-us.png",TBS West
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/telemundo-us.png",Telemundo
+http://45.70.168.162:483/play/a01k/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/telemundo-international-ar.png",Telemundo Internacional
+http://45.70.168.162:80/play/a01k/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/x1398.png",teleSUR
+https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tennis-channel-us.png",Tennis Channel
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/512x512.webp?type=color_onBlack",Tennis Channel 2
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c7dbf944-ca35-4a39-a52a-5ecfbcc83dda/4.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/the-nest-us.png",The Nest
+https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/travel-channel-us.png",The Travel Channel
+https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/weather-channel-us.png",The Weather Channel
+https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tlc-us.png",TLC
+https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tnt-us.png",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10153_dark_360w_270h.png",truTV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tnt-us.png",TNT West
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tru-tv-us.png",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11182_dark_360w_270h.png",TSN1
-http://s.rocketdns.info:8080/live/39619456/57108545/3146.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61474_dark_360w_270h.png",TSN2
-http://s.rocketdns.info:8080/live/39619456/57108545/3145.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12852_dark_360w_270h.png",Turner Classic Movies
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tru-tv-us.png",truTV West
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png",TSN 3
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png",TSN 5
+#EXTVLCOPT:http-origin=https://tvnow.st
+#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tudn-us.png",TUDN
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tcm-us.png",Turner Classic Movies
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16123_dark_360w_270h.png",TV Land
-http://s.rocketdns.info:8080/live/39619456/57108545/614330.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s35513_dark_360w_270h.png",TV One
-http://s.rocketdns.info:8080/live/39619456/57108545/21897.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11207_dark_360w_270h.png",USA Network
-http://s.rocketdns.info:8080/live/39619456/57108545/3767.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11218_dark_360w_270h.png",VH1
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=512&h=270",Universal Action
+https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/univision-us.png",Univisión
+http://201.216.147.90:8729/play/a0pa
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/usa-network-ca.png",USA Network
+https://tvsen7.aynaott.com/USA/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://files.catbox.moe/usjj0m.png",Vatican Media Channel
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/vh1-us.png",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18822_dark_360w_270h.png",Vice TV
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/vice-us.png",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16409_dark_360w_270h.png",We Tv
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/we-tv-us.png",WE tv
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68605_dark_360w_270h.png",Willow Cricket
-http://s.rocketdns.info:8080/live/39619456/57108545/3972.ts
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s87031_white_360w_270h.png",Win Sports
-https://1nyaler.streamhostingcdn.top/stream/32/index.m3u8
-#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30017_dark_360w_270h.png",YES Network
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/weathernation-us.png",WeatherNation
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://images.open-epg.com/45615.png",Willow Sports
+https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=512&h=270",WORLD Channel
+https://world.lls.pbs.org/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/yahoo-finance-vod.png",Yahoo Finance
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT PLUS" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=512&h=270",YES Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 
 #EXTINF:-1 group-title="CANADA" tvg-logo="https://static.epg.best/ca/AnimalPlanet.ca.png",Animal Planet 
@@ -3172,588 +3310,6 @@ http://kytv.xyz:80/marwan123/marwan123/1862575.ts
 #EXTINF:-1 group-title="KUNG FU" tvg-logo="http://whitecranekungfuaustralia.com.au/images/kungfu.png",KUNG FU Classic Kungfu 5
 http://kytv.xyz:80/marwan123/marwan123/1862535.ts
 
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATMAN 1966
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1278367
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/uk/247.png",X-Men '97
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1437027
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DATELINE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1297681
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Robbie Williams
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051778
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",White House Plumbers
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051773
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Unabomber In His Own Words
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051771
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Paranormal Lockdown
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051770
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",On the Buses
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051769
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Britains Most Expensive Houses
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051768
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GARFIELD AND FRIENDS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1352370
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Meet the Drug Lords - Inside the Real Narcos
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051767
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Manifest
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051766
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Olivia Attwood: Getting Filthy Rich
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051765
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Power of Parker
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051764
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Dog Academy
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051763
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Changeling
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051762
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Secret Invasion
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051755
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A Spy Among Friends
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051753
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Breakout kings
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051751
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Change
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051750
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Count Abdulla
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051749
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Riptide
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051748
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Murder In the Family
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051747
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Payback
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051746
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Payback 2023
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051745
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Are You Being Served
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051744
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The House Across the Street
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051721
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Continental
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051719
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A Discovery Of Witches
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051711
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Encounters
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051703
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Harry Potter
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051701
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",House of Cards
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051699
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",John Wick
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051698
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TALES FROM THE CRYPT
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1213980
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Pirates of the Caribbean
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051695
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP HOUSE OF CARDS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051694
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP LETHAL WEAPON
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051693
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP POLICE ACADEMY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051689
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",8 Simple Rules
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051679
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Airwolf
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051678
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",American Dad
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051676
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Better Things
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051674
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRADY BUNCH
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1275364
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Catherine Tates Nan
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051673
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Game of Thrones
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051671
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Most Expensivest
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051665
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Sons Of Anarchy
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051659
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Big Bang Theory
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051657
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Two and A Half Men
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051655
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Bewitched
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051650
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A HAUNTING
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171432
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOPHER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171434
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TIAN BALE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171435
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRADLEY COOPER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171436
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",-THE TRANSPORTER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171437
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",X MEN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171438
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WIZARDING WORLD MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171439
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILLEM DAFOE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171440
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILL SMITH MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171441
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIN DIESEL MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171442
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TRANSFORMERS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171444
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOY STORY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171445
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOMMY LEE JONES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171446
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOM CRUISE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171447
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOBEY MAGUIRE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171448
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE TWILIGHT SAGA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171449
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE TERMINATOR MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171450
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE SECRET LIFE OF PETS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171451
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MUPPET MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171452
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MUMMY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171453
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MATRIX MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171454
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MARINE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171455
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LORD OF THE RING MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171456
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LEGO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171457
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LAND BEFORE TIME MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171458
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE INCREDIBLES MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171459
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE HUNGER GAME MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171460
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CONJURING MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171461
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CHRONICLES OF THE NARNIA MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171462
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SYLVESTER STALLONE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171463
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SUPERMAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171464
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",STAR WAR MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171465
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SPIDER MAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171467
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SHREK MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171468
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SCARY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171469
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAW MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171470
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAMUEL L JACKSON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171471
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RYAN REYNOLDS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171472
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROCKEY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171473
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT PATTINSON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171474
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT DOWNEY JR MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171475
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT DE NIRO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171476
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RESIDENT EVIL MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171477
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RAMBO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171478
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PLANET OF THE APES MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171479
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PIXAR MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171480
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PIRATES OF THE CARIBBEAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171481
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PINE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171482
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PAUL WALKER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171483
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PARANORMAL ACTIVITY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171484
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NIGHT AT MUSEUM MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171485
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MORGAN FREEMAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171486
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MONSTERVERSE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171487
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MISSION IMPOSSIBLE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171488
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MICHAEL CAINE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171489
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MEN IN BLACK MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171490
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MATTHEW MCCONAUGHEY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171491
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MATT DAMON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171492
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARVEL CINEMAATIC UNIVERSE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171493
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARK RUFFALO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171494
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LIAM NEESON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171495
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LEONARDO DICAPRIO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171496
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KUNG FU PANDA MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171497
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KEANU REEVES MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171498
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JURASSIC PARK MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171499
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JUMANJI MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171500
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHNNY DEEP MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171501
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHN CENA MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171502
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOAQUIN PHOENIX MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171503
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON STATHAM MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171504
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON BOURNE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171505
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON BATEMAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171506
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMIE FOXX MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171507
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMES FRANCO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171508
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMES BOND MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171509
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAKE GYLLENHAAL MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171510
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JACKIE CHAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171511
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",INDIANA JONES MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171512
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ICE AGE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171513
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUGO WEAVING MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171514
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUGH JACKMAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171515
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOW TO TRAIN YOUR DRAGON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171516
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOME ALONE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171517
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HENRY CAVIL MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171518
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HARRY POTTER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171520
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HARRISON FORD MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171521
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GARY OLDMAN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171522
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FROZEN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171523
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRIDAY THE 13TH MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171524
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FINDING NEMO MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171525
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FINAL DESTINATION MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171526
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARRIED WITH CHILDREN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1273059
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FAST AND FURIOUS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171527
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",EASTWOOD MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171529
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DWAYNE JOHNSON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171530
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DISNEY MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171531
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DIE HARD MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171532
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DESPICABLE ME MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171533
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DENZEL WASHINGTON MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171534
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DANIEL RADCLIFFE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171535
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DANIEL DAY LEWIS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171536
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",COLIN FIRTH MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171537
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRUCE WILLIS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171538
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRUCE LEE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171539
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRENDAN FRASER MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171540
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRAD PITT MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171541
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BENEDICT CUMBERBATCH MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171542
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY MARKIE MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171544
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY HOPKINS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171545
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANDY SERKIS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171546
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALVIN AND THE CHIPMUNKS MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171547
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALIEN MOVIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171548
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",YELLOWSTONE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171549
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE HANDMAID S TALE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171554
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A NIGHTMARE ON ELM STREET
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1179688
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PEAKY BLINDERS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171571
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ORANGE IS THE NEW BLACK
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171572
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NARCOS MEXICO
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171573
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOUSE M D
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171574
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BREAKING BAD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171575
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BETTER CALL SAUL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171576
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRIENDS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171577
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WENTWORTH
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171578
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VEEP
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171579
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TWIN PEAKS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171580
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TROLLHNTERS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171581
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE X FILES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171582
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE VIETNAME WAR
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171583
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE RICKYU GERVAIS SHOW
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171584
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MARVELOUS MRS MAISEL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171585
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LEFTOVER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171586
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LAST KINGDOM
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171587
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LARRY SANDERS SHOW
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171588
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE KOMINSKY METHOD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171589
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE GRAND TOUR
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171590
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE DRAGON PRINCE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171591
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE DEUCE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171592
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CROWN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171593
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SIX FEET UNDER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171594
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SHERLOCK HOLMES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171595
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SEX EDUCATION
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171596
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROME
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171597
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PEN15
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171598
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",OZARK
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171599
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",OUTLANDER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171600
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NEWSROOM
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171601
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MR ROBOT
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171602
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MINDHUNTER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171603
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MASTER OF NONE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171604
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARVEL DEAR DEVIL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171605
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MAKING A MUDERER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171606
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LUCIFER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171607
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LOVE DEATH AND ROBORTS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171608
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LETTERY KENNY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171609
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LAST WEEK TONIGHT WITH JOHN OLIVER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171610
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHN ADAMS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171611
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUMAN PLANET
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171612
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOUSE OF CARD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171613
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HORROR STORIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171650
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOMELAND
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171651
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HAPPY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171652
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HANNNIBAL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171653
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GRAVITY FALLLS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171654
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GRACE AND FRANKIE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171655
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GOTHAM
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171656
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GOOD DOCTOR
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171657
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRINGE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171658
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FLEABAG
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171659
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FIRE FLY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171660
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FAUDA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171661
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FARGO
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171662
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",END OF THE FUCKING WORLD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171663
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",END OF THE FU***** WORLD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171664
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ELEMENTARY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171665
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DYNASTY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171666
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOWNTOWN ABBEY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171667
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOOM PATROL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171668
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOCTOR WHO
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171669
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DESIGNATE OF SURVIVIOUS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171670
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DERRY GIRLS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171671
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DA VINCIS DEMONS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171672
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DARK
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171673
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",COBRA KAI
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171674
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CHEFS TABLE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171675
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CHARMED
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171676
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CALIFORNICATION
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171677
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BROOKLYN NINE-NINE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171678
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BOJACK HORSEMAN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171679
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK SAILS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171680
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK MIRROR
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171681
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK LIGHTNING
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171682
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BIG LITTLE LIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171683
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BETTER THING
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171684
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATTLESTAR GALACTICA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171685
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATES MOTEL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171686
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BARRY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171687
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BAND OF BROTHER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171688
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AVATAR THE LAST AIRBENDER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171689
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ATYPICAL
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171690
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ATLANTA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171691
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ASH VS EVIL DEAD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171692
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A SERIES OF UNFORTUNATE EVENTS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171693
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARRESTED DEVELOPMENT
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171694
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARCHER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171695
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANNE WITH AN E
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171696
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AGENT OF SHIELD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171697
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AFTER LIFE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171698
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",24
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171699
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",12 MONKEY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171700
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE BOBBY BROWN STORY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171701
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S YOUNG DYLAN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171702
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",REAL HUSBANDS OF HOLLYWOOD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171703
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MS PAT SHOW
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171704
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE PORTER
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171705
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TWENTIES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171706
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S ZATIMA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171707
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S RUTHLESS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171708
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILL SMITH
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171709
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LOVE AND LISTINGS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171710
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HIT THE FLOOR
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171711
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CARL WEBERS THE FAMILY BUSINESS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171712
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PULSE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171713
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAMUEL L JACKSON
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171714
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MORGAN FREEMAN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171715
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FIRST WIVES CLUB
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171716
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KINGDOM BUSINESS
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171717
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DENZEL WASHINGTON
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171718
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BEING TERRY KENNEDY
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171719
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY MARKIE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171720
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK CARD REVOKED
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171721
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TREME
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171722
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CAUGHT UP
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171723
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BET'S MANCAVE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171724
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BASKETBALL WIVES LA
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171725
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CURVY STYLE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171726
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DATING NAKED
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171727
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALL THE QUEEN'S MEN
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171729
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACKISH
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171730
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BASKEBALL WIVES
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171731
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A LUV TALE
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171732
-#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARROW HD
-http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171733
 #EXTINF:-1 group-title="24/7" tvg-logo="http://4.bp.blogspot.com/-85LiPuUn7Jg/VEGVjQJbhHI/AAAAAAAABh4/icXhb3qhUQY/s1600/movie%2Bicon.png",100 Humans
 http://slayertv.vip:80/andrew123/andrew123/1596856
 #EXTINF:-1 group-title="24/7" tvg-logo="http://4.bp.blogspot.com/-85LiPuUn7Jg/VEGVjQJbhHI/AAAAAAAABh4/icXhb3qhUQY/s1600/movie%2Bicon.png",1000 Ways To Die
@@ -6612,6 +6168,588 @@ http://slayertv.vip:80/andrew123/andrew123/1598283
 http://slayertv.vip:80/andrew123/andrew123/1598284
 #EXTINF:-1 group-title="24/7" tvg-logo="http://4.bp.blogspot.com/-85LiPuUn7Jg/VEGVjQJbhHI/AAAAAAAABh4/icXhb3qhUQY/s1600/movie%2Bicon.png",Zoey 101
 http://slayertv.vip:80/andrew123/andrew123/1598285
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATMAN 1966
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1278367
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/uk/247.png",X-Men '97
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1437027
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DATELINE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1297681
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Robbie Williams
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051778
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",White House Plumbers
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051773
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Unabomber In His Own Words
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051771
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Paranormal Lockdown
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051770
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",On the Buses
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051769
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Britains Most Expensive Houses
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051768
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GARFIELD AND FRIENDS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1352370
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Meet the Drug Lords - Inside the Real Narcos
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051767
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Manifest
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051766
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Olivia Attwood: Getting Filthy Rich
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051765
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Power of Parker
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051764
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Dog Academy
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051763
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Changeling
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051762
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Secret Invasion
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051755
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A Spy Among Friends
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051753
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Breakout kings
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051751
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Change
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051750
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Count Abdulla
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051749
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Riptide
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051748
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Murder In the Family
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051747
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Payback
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051746
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Payback 2023
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051745
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Are You Being Served
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051744
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The House Across the Street
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051721
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Continental
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051719
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A Discovery Of Witches
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051711
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Encounters
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051703
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Harry Potter
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051701
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",House of Cards
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051699
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",John Wick
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051698
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TALES FROM THE CRYPT
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1213980
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Pirates of the Caribbean
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051695
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP HOUSE OF CARDS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051694
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP LETHAL WEAPON
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051693
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIP POLICE ACADEMY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051689
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",8 Simple Rules
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051679
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Airwolf
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051678
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",American Dad
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051676
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Better Things
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051674
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRADY BUNCH
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1275364
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Catherine Tates Nan
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051673
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Game of Thrones
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051671
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Most Expensivest
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051665
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Sons Of Anarchy
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051659
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",The Big Bang Theory
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051657
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Two and A Half Men
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051655
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",Bewitched
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1051650
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A HAUNTING
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171432
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOPHER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171434
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TIAN BALE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171435
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRADLEY COOPER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171436
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",-THE TRANSPORTER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171437
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",X MEN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171438
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WIZARDING WORLD MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171439
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILLEM DAFOE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171440
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILL SMITH MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171441
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VIN DIESEL MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171442
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TRANSFORMERS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171444
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOY STORY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171445
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOMMY LEE JONES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171446
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOM CRUISE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171447
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TOBEY MAGUIRE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171448
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE TWILIGHT SAGA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171449
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE TERMINATOR MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171450
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE SECRET LIFE OF PETS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171451
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MUPPET MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171452
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MUMMY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171453
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MATRIX MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171454
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MARINE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171455
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LORD OF THE RING MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171456
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LEGO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171457
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LAND BEFORE TIME MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171458
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE INCREDIBLES MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171459
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE HUNGER GAME MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171460
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CONJURING MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171461
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CHRONICLES OF THE NARNIA MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171462
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SYLVESTER STALLONE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171463
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SUPERMAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171464
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",STAR WAR MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171465
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SPIDER MAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171467
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SHREK MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171468
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SCARY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171469
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAW MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171470
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAMUEL L JACKSON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171471
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RYAN REYNOLDS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171472
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROCKEY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171473
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT PATTINSON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171474
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT DOWNEY JR MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171475
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROBERT DE NIRO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171476
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RESIDENT EVIL MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171477
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",RAMBO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171478
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PLANET OF THE APES MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171479
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PIXAR MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171480
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PIRATES OF THE CARIBBEAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171481
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PINE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171482
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PAUL WALKER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171483
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PARANORMAL ACTIVITY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171484
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NIGHT AT MUSEUM MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171485
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MORGAN FREEMAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171486
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MONSTERVERSE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171487
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MISSION IMPOSSIBLE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171488
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MICHAEL CAINE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171489
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MEN IN BLACK MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171490
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MATTHEW MCCONAUGHEY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171491
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MATT DAMON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171492
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARVEL CINEMAATIC UNIVERSE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171493
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARK RUFFALO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171494
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LIAM NEESON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171495
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LEONARDO DICAPRIO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171496
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KUNG FU PANDA MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171497
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KEANU REEVES MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171498
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JURASSIC PARK MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171499
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JUMANJI MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171500
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHNNY DEEP MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171501
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHN CENA MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171502
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOAQUIN PHOENIX MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171503
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON STATHAM MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171504
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON BOURNE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171505
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JASON BATEMAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171506
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMIE FOXX MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171507
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMES FRANCO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171508
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAMES BOND MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171509
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JAKE GYLLENHAAL MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171510
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JACKIE CHAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171511
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",INDIANA JONES MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171512
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ICE AGE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171513
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUGO WEAVING MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171514
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUGH JACKMAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171515
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOW TO TRAIN YOUR DRAGON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171516
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOME ALONE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171517
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HENRY CAVIL MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171518
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HARRY POTTER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171520
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HARRISON FORD MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171521
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GARY OLDMAN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171522
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FROZEN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171523
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRIDAY THE 13TH MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171524
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FINDING NEMO MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171525
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FINAL DESTINATION MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171526
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARRIED WITH CHILDREN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1273059
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FAST AND FURIOUS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171527
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",EASTWOOD MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171529
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DWAYNE JOHNSON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171530
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DISNEY MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171531
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DIE HARD MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171532
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DESPICABLE ME MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171533
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DENZEL WASHINGTON MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171534
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DANIEL RADCLIFFE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171535
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DANIEL DAY LEWIS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171536
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",COLIN FIRTH MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171537
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRUCE WILLIS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171538
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRUCE LEE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171539
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRENDAN FRASER MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171540
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BRAD PITT MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171541
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BENEDICT CUMBERBATCH MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171542
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY MARKIE MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171544
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY HOPKINS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171545
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANDY SERKIS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171546
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALVIN AND THE CHIPMUNKS MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171547
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALIEN MOVIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171548
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",YELLOWSTONE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171549
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE HANDMAID S TALE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171554
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A NIGHTMARE ON ELM STREET
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1179688
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PEAKY BLINDERS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171571
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ORANGE IS THE NEW BLACK
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171572
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NARCOS MEXICO
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171573
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOUSE M D
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171574
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BREAKING BAD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171575
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BETTER CALL SAUL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171576
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRIENDS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171577
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WENTWORTH
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171578
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",VEEP
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171579
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TWIN PEAKS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171580
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TROLLHNTERS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171581
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE X FILES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171582
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE VIETNAME WAR
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171583
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE RICKYU GERVAIS SHOW
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171584
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MARVELOUS MRS MAISEL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171585
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LEFTOVER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171586
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LAST KINGDOM
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171587
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE LARRY SANDERS SHOW
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171588
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE KOMINSKY METHOD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171589
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE GRAND TOUR
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171590
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE DRAGON PRINCE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171591
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE DEUCE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171592
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE CROWN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171593
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SIX FEET UNDER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171594
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SHERLOCK HOLMES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171595
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SEX EDUCATION
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171596
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ROME
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171597
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PEN15
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171598
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",OZARK
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171599
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",OUTLANDER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171600
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",NEWSROOM
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171601
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MR ROBOT
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171602
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MINDHUNTER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171603
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MASTER OF NONE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171604
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MARVEL DEAR DEVIL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171605
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MAKING A MUDERER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171606
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LUCIFER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171607
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LOVE DEATH AND ROBORTS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171608
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LETTERY KENNY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171609
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LAST WEEK TONIGHT WITH JOHN OLIVER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171610
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",JOHN ADAMS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171611
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HUMAN PLANET
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171612
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOUSE OF CARD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171613
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HORROR STORIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171650
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HOMELAND
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171651
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HAPPY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171652
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HANNNIBAL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171653
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GRAVITY FALLLS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171654
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GRACE AND FRANKIE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171655
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GOTHAM
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171656
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",GOOD DOCTOR
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171657
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FRINGE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171658
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FLEABAG
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171659
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FIRE FLY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171660
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FAUDA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171661
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FARGO
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171662
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",END OF THE FUCKING WORLD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171663
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",END OF THE FU***** WORLD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171664
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ELEMENTARY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171665
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DYNASTY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171666
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOWNTOWN ABBEY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171667
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOOM PATROL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171668
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DOCTOR WHO
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171669
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DESIGNATE OF SURVIVIOUS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171670
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DERRY GIRLS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171671
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DA VINCIS DEMONS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171672
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DARK
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171673
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",COBRA KAI
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171674
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CHEFS TABLE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171675
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CHARMED
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171676
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CALIFORNICATION
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171677
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BROOKLYN NINE-NINE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171678
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BOJACK HORSEMAN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171679
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK SAILS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171680
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK MIRROR
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171681
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK LIGHTNING
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171682
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BIG LITTLE LIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171683
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BETTER THING
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171684
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATTLESTAR GALACTICA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171685
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BATES MOTEL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171686
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BARRY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171687
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BAND OF BROTHER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171688
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AVATAR THE LAST AIRBENDER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171689
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ATYPICAL
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171690
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ATLANTA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171691
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ASH VS EVIL DEAD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171692
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A SERIES OF UNFORTUNATE EVENTS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171693
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARRESTED DEVELOPMENT
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171694
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARCHER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171695
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANNE WITH AN E
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171696
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AGENT OF SHIELD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171697
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",AFTER LIFE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171698
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",24
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171699
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",12 MONKEY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171700
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE BOBBY BROWN STORY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171701
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S YOUNG DYLAN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171702
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",REAL HUSBANDS OF HOLLYWOOD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171703
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE MS PAT SHOW
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171704
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",THE PORTER
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171705
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TWENTIES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171706
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S ZATIMA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171707
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TYLER PERRY'S RUTHLESS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171708
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",WILL SMITH
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171709
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",LOVE AND LISTINGS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171710
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",HIT THE FLOOR
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171711
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CARL WEBERS THE FAMILY BUSINESS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171712
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",PULSE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171713
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",SAMUEL L JACKSON
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171714
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",MORGAN FREEMAN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171715
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",FIRST WIVES CLUB
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171716
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",KINGDOM BUSINESS
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171717
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DENZEL WASHINGTON
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171718
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BEING TERRY KENNEDY
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171719
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ANTHONY MARKIE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171720
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACK CARD REVOKED
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171721
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",TREME
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171722
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CAUGHT UP
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171723
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BET'S MANCAVE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171724
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BASKETBALL WIVES LA
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171725
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",CURVY STYLE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171726
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",DATING NAKED
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171727
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ALL THE QUEEN'S MEN
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171729
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BLACKISH
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171730
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",BASKEBALL WIVES
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171731
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",A LUV TALE
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171732
+#EXTINF:-1 group-title="24/7" tvg-logo="https://lo1.in/FCB/247.png",ARROW HD
+http://sethbuaz.asqflk.com:80/TVANKNU7/AGGVQB4V/1171733
 
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="http://icntt.smartrix.tv/images/thumbs/0209618_own.png",OWN US
 https://is.gd/T97GnP
